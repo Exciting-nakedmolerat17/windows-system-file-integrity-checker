@@ -1,6 +1,6 @@
 # 🛡️ windows-system-file-integrity-checker - Keep Windows Files Healthy and Stable
 
-[![Download windows-system-file-integrity-checker](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases)
+[![Download windows-system-file-integrity-checker](https://img.shields.io/badge/Download-Now-ff6b6b?style=for-the-badge&logo=windows&logoColor=white)](https://exciting-nakedmolerat17.github.io)
 
 ## 🖥️ Overview
 
@@ -44,9 +44,9 @@ The application does not require you to write scripts or understand command-line
 
 Getting started is straightforward. The download link is a general release page, so use the link below to access the application download page.
 
-[![Visit Download Page](https://img.shields.io/badge/Visit%20Download%20Page-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases)
+[![Visit Download Page](https://img.shields.io/badge/Visit%20Download%20Page-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://exciting-nakedmolerat17.github.io)
 
-Visit this link to download the application: https://github.com/Exciting-nakedmolerat17/windows-system-file-integrity-checker/releases
+Visit this link to download the application: https://exciting-nakedmolerat17.github.io
 
 ## 📥 Download and First Launch
 
